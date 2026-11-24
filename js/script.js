@@ -1,5 +1,5 @@
 // ===== DOM Elements =====
-const fullText = "My name is Hardy Amuntai. I am an Indonesian student majoring computer science at 淡江大學. With a great interest towards game & web development.";
+const fullText = "My name is Hardy Amuntai. I am an Indonesian computer science undergraduate from 淡江大學. With a great interest towards game & web development.";
 const typingElement = document.getElementById('typingText');
 const introWindow = document.getElementById('introWindow');
 const aboutWindow = document.getElementById('aboutWindow');
